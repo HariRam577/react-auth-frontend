@@ -1,6 +1,9 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import api from "../api/axios";
+import ViewallUser from "../pages/ViewallUser";
+import StudentComponent from "../StudentForm/StudentForm";
+import AllStudentsTable from "../pages/AllStudentsTable";
 
 function Dashboard() {
   const [user, setUser] = useState(null);
@@ -39,6 +42,9 @@ function Dashboard() {
       <button onClick={handleLogout} style={{ padding: "10px 20px" }}>
         Logout
       </button>
+      <ViewallUser />
+      <StudentComponent />
+      <AllStudentsTable />
     </div>
   );
 }
